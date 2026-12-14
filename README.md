@@ -13,7 +13,7 @@ Halaman: Beranda, Katalog, Lelang, Layanan, Tentang dan Kontak. Menu dan footer 
 | Daftar ikan di katalog | `data/koi.json` |
 | Teks halaman | `index.html`, `katalog.html`, `lelang.html`, `layanan.html`, `tentang.html`, `kontak.html` |
 | Warna dan tampilan | `assets/css/style.css` |
-| Logo | `assets/img/sutera-koi-logo.jpg` |
+| Logo | `assets/img/sutera-koi-logo.png` |
 
 ### Menambah ikan ke katalog
 
@@ -75,4 +75,6 @@ Delapan varietas contoh memakai `referensi` di `data/koi.json`; kredit, tautan s
 
 ## Logo resmi
 
-`assets/img/sutera-koi-logo.jpg` diambil dari foto profil publik https://www.instagram.com/sutera.koi/ dan dicocokkan dengan contoh logo pemilik. Resolusi sumber 150×150 piksel, dipakai tanpa menggambar ulang pada header, footer, dan favicon.
+`assets/img/sutera-koi-logo.png` diambil dari foto profil publik https://www.instagram.com/sutera.koi/ dan dicocokkan dengan contoh logo pemilik. Resolusi sumber 150×150 piksel, dipakai tanpa menggambar ulang pada header, footer, dan favicon.
+
+Logo PNG transparan dibuat dari referensi logo asli dengan penghapusan latar berbantuan AI. Warna putih pada tubuh koi dipertahankan. JPG asli disimpan sebagai referensi.
