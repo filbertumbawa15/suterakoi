@@ -13,7 +13,7 @@ Halaman: Beranda, Katalog, Lelang, Layanan, Tentang dan Kontak. Menu dan footer 
 | Daftar ikan di katalog | `data/koi.json` |
 | Teks halaman | `index.html`, `katalog.html`, `lelang.html`, `layanan.html`, `tentang.html`, `kontak.html` |
 | Warna dan tampilan | `assets/css/style.css` |
-| Logo | `assets/img/logo-mark.svg` |
+| Logo | `assets/img/sutera-koi-logo.jpg` |
 
 ### Menambah ikan ke katalog
 
@@ -72,3 +72,7 @@ sudo suterakoi-update
 ## Foto referensi katalog
 
 Delapan varietas contoh memakai `referensi` di `data/koi.json`; kredit, tautan sumber, dan lisensi dicatat di `data/photo-credits.json` serta ditampilkan pada setiap foto. Foto referensi bukan foto stok asli. Semua versi WebP hanya diperkecil/dikompresi dan mempertahankan lisensi sumber. Isi `foto` dengan foto ikan sebenarnya untuk menggantikan referensi secara otomatis.
+
+## Logo resmi
+
+`assets/img/sutera-koi-logo.jpg` diambil dari foto profil publik https://www.instagram.com/sutera.koi/ dan dicocokkan dengan contoh logo pemilik. Resolusi sumber 150×150 piksel, dipakai tanpa menggambar ulang pada header, footer, dan favicon.
