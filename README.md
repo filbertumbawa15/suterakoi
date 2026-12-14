@@ -81,4 +81,8 @@ Logo PNG transparan dibuat dari referensi logo asli dengan penghapusan latar ber
 
 ## Demo administrasi stok
 
-Buka `/admin-demo.html` untuk presentasi inventaris. Seluruh data adalah data contoh fiktif yang ditulis terpisah dari katalog. Mendukung tambah, edit, hapus, status tersedia/karantina/terjual, pencarian, filter, dan reset. Perubahan tersimpan hanya di localStorage browser dengan key `suterakoi-stock-demo-v1`. Tidak ada backend, autentikasi, atau sinkronisasi antarperangkat. Jangan masukkan data internal. Halaman ini dapat diakses publik melalui URL langsung dan tidak ditautkan pada menu pelanggan.
+Buka `/admin-demo.html` untuk presentasi inventaris. Seluruh data adalah data contoh fiktif yang ditulis terpisah dari katalog. Mendukung tambah, edit, hapus, status tersedia/karantina/terjual, pencarian, filter, dan reset. Perubahan tersimpan hanya di localStorage browser dengan key `suterakoi-stock-demo-v1`. Tidak ada backend, autentikasi server, atau sinkronisasi antarperangkat. Jangan masukkan data internal. Halaman ini dapat diakses publik melalui URL langsung dan tidak ditautkan pada menu pelanggan.
+
+### Login demo
+
+`admin-demo.html` dimulai dengan login simulasi. Username `demo`, password `SuteraDemo123`, juga tersedia lewat tombol Isi akun demo. Sesi disimpan di sessionStorage per tab, logout menghapus sesi tanpa menghapus stok contoh. Semua layar ditandai DUMMY DATA. Kredensial publik ini hanya untuk presentasi, bukan pembatas akses data atau autentikasi produksi.
