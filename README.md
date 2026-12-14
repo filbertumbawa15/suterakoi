@@ -78,3 +78,7 @@ Delapan varietas contoh memakai `referensi` di `data/koi.json`; kredit, tautan s
 `assets/img/sutera-koi-logo.png` diambil dari foto profil publik https://www.instagram.com/sutera.koi/ dan dicocokkan dengan contoh logo pemilik. Resolusi sumber 150×150 piksel, dipakai tanpa menggambar ulang pada header, footer, dan favicon.
 
 Logo PNG transparan dibuat dari referensi logo asli dengan penghapusan latar berbantuan AI. Warna putih pada tubuh koi dipertahankan. JPG asli disimpan sebagai referensi.
+
+## Demo administrasi stok
+
+Buka `/admin-demo.html` untuk presentasi inventaris. Seluruh data adalah data contoh fiktif yang ditulis terpisah dari katalog. Mendukung tambah, edit, hapus, status tersedia/karantina/terjual, pencarian, filter, dan reset. Perubahan tersimpan hanya di localStorage browser dengan key `suterakoi-stock-demo-v1`. Tidak ada backend, autentikasi, atau sinkronisasi antarperangkat. Jangan masukkan data internal. Halaman ini dapat diakses publik melalui URL langsung dan tidak ditautkan pada menu pelanggan.
