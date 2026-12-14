@@ -68,3 +68,7 @@ sudo suterakoi-update
 ## Foto suasana
 
 `assets/img/koi-pond.webp`: “Ojiya Nishikigoi no Sato ac (3)” oleh Asturio Cantabrio, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ojiya_Nishikigoi_no_Sato_ac_(3).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Versi WebP diperkecil/dikompresi; foto turunannya tetap CC BY-SA 4.0. Kredit juga ditampilkan di footer. Foto ini untuk suasana, bukan stok Sutera Koi.
+
+## Foto referensi katalog
+
+Delapan varietas contoh memakai `referensi` di `data/koi.json`; kredit, tautan sumber, dan lisensi dicatat di `data/photo-credits.json` serta ditampilkan pada setiap foto. Foto referensi bukan foto stok asli. Semua versi WebP hanya diperkecil/dikompresi dan mempertahankan lisensi sumber. Isi `foto` dengan foto ikan sebenarnya untuk menggantikan referensi secara otomatis.

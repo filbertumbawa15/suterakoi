@@ -93,10 +93,12 @@
 
   function isSold(k) { return String(k.status).toLowerCase() === "terjual"; }
   function askText(k) { return "Halo Sutera Koi, saya tertarik dengan ikan " + k.kode + " (" + k.varietas + " " + k.ukuran_cm + " cm). Masih ada?"; }
-  function picture(k, cls) {
-    return k.foto
-      ? '<img src="' + esc(k.foto) + '" alt="' + esc(k.varietas + " " + k.ukuran_cm + " cm") + '" loading="lazy">'
-      : '<div class="photo-pending"><span>Foto segera hadir</span><small>Minta foto &amp; video ikan ini via WhatsApp</small></div>';
+  function picture(k) {
+    if (k.foto) return '<img src="' + esc(k.foto) + '" alt="' + esc(k.varietas + " " + k.ukuran_cm + " cm") + '" loading="lazy">';
+    var r = k.referensi;
+    if (!r) return '<div class="photo-pending"><span>Foto segera hadir</span><small>Minta foto &amp; video ikan ini via WhatsApp</small></div>';
+    return '<figure class="reference-photo"><img src="' + esc(r.path) + '" alt="Foto referensi varietas ' + esc(k.varietas) + ', bukan ikan yang dijual" loading="lazy">' +
+      '<figcaption><strong>Foto referensi · bukan stok asli</strong><details><summary>Kredit foto</summary><a href="' + esc(r.source) + '" target="_blank" rel="noopener">' + esc(r.author) + '</a> · <a href="' + esc(r.license_url || r.source) + '" target="_blank" rel="noopener">' + esc(r.license) + '</a>. Diperkecil dan dikompresi.</details></figcaption></figure>';
   }
   function metaRows(k) {
     return [["Breeder", k.breeder], ["Umur", k.umur], ["Gender", k.gender], ["Harga", k.harga || "Tanya via WA"]]

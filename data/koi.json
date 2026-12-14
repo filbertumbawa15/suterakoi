@@ -2,13 +2,182 @@
   "contoh": true,
   "catatan": "Ubah \"contoh\" jadi false setelah data asli diisi. label: \"hot\", \"baru\" atau \"\". unggulan: true untuk ikan yang tampil besar di bagian Pilihan minggu ini (pakai satu saja). foto boleh kosong, isi dengan path seperti assets/img/koi/sk-001.jpg.",
   "ikan": [
-    { "kode": "SK-001", "varietas": "Kohaku", "breeder": "Izuru Koi Farm", "ukuran_cm": 34, "umur": "2 sai", "gender": "Belum diketahui", "harga": "", "status": "tersedia", "label": "hot", "unggulan": true, "foto": "" },
-    { "kode": "SK-002", "varietas": "Showa", "breeder": "Izuru Koi Farm", "ukuran_cm": 36, "umur": "2 sai", "gender": "Belum diketahui", "harga": "", "status": "tersedia", "label": "baru", "foto": "" },
-    { "kode": "SK-003", "varietas": "Sanke", "breeder": "Izuru Koi Farm", "ukuran_cm": 37, "umur": "2 sai", "gender": "Belum diketahui", "harga": "", "status": "tersedia", "label": "", "foto": "" },
-    { "kode": "SK-004", "varietas": "Kujaku", "breeder": "Izuru Koi Farm", "ukuran_cm": 37, "umur": "2 sai", "gender": "Belum diketahui", "harga": "", "status": "terjual", "label": "", "foto": "" },
-    { "kode": "SK-005", "varietas": "Tancho", "breeder": "", "ukuran_cm": 30, "umur": "Tosai", "gender": "Belum diketahui", "harga": "", "status": "tersedia", "label": "hot", "foto": "" },
-    { "kode": "SK-006", "varietas": "Ogon", "breeder": "", "ukuran_cm": 28, "umur": "Tosai", "gender": "Belum diketahui", "harga": "", "status": "tersedia", "label": "baru", "foto": "" },
-    { "kode": "SK-007", "varietas": "Asagi", "breeder": "", "ukuran_cm": 40, "umur": "3 sai", "gender": "Betina", "harga": "", "status": "tersedia", "label": "", "foto": "" },
-    { "kode": "SK-008", "varietas": "Shiro Utsuri", "breeder": "", "ukuran_cm": 33, "umur": "2 sai", "gender": "Belum diketahui", "harga": "", "status": "tersedia", "label": "", "foto": "" }
+    {
+      "kode": "SK-001",
+      "varietas": "Kohaku",
+      "breeder": "Izuru Koi Farm",
+      "ukuran_cm": 34,
+      "umur": "2 sai",
+      "gender": "Belum diketahui",
+      "harga": "",
+      "status": "tersedia",
+      "label": "hot",
+      "unggulan": true,
+      "foto": "",
+      "referensi": {
+        "variety": "Kohaku",
+        "path": "assets/img/references/kohaku.webp",
+        "title": "Kohaku nishikigoi Konishi Koi Farm Martin Kammerer ID7185-.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kohaku_nishikigoi_Konishi_Koi_Farm_Martin_Kammerer_ID7185-.jpg",
+        "author": "Martin Kammerer",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Kohaku (nishikigoi). Photo by Martin Kammerer (own work) at Konishi Koi Farm, Nishi-ku, Hiroshima, Japan."
+      }
+    },
+    {
+      "kode": "SK-002",
+      "varietas": "Showa",
+      "breeder": "Izuru Koi Farm",
+      "ukuran_cm": 36,
+      "umur": "2 sai",
+      "gender": "Belum diketahui",
+      "harga": "",
+      "status": "tersedia",
+      "label": "baru",
+      "foto": "",
+      "referensi": {
+        "variety": "Showa",
+        "path": "assets/img/references/showa.webp",
+        "title": "Showa vom Züchter Isa.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Showa_vom_Z%C3%BCchter_Isa.jpg",
+        "author": "Robsig12",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Dieser Showa stammt von dem bekannten Züchter Isa."
+      }
+    },
+    {
+      "kode": "SK-003",
+      "varietas": "Sanke",
+      "breeder": "Izuru Koi Farm",
+      "ukuran_cm": 37,
+      "umur": "2 sai",
+      "gender": "Belum diketahui",
+      "harga": "",
+      "status": "tersedia",
+      "label": "",
+      "foto": "",
+      "referensi": {
+        "variety": "Sanke",
+        "path": "assets/img/references/sanke.webp",
+        "title": "Sanke.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Sanke.JPG",
+        "author": "Maxikoi",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Sanke (Koi)"
+      }
+    },
+    {
+      "kode": "SK-004",
+      "varietas": "Kujaku",
+      "breeder": "Izuru Koi Farm",
+      "ukuran_cm": 37,
+      "umur": "2 sai",
+      "gender": "Belum diketahui",
+      "harga": "",
+      "status": "terjual",
+      "label": "",
+      "foto": "",
+      "referensi": {
+        "variety": "Kujaku",
+        "path": "assets/img/references/kujaku.webp",
+        "title": "Kujaku nishikigoi Konishi Koi Farm Martin Kammerer ID3251-.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kujaku_nishikigoi_Konishi_Koi_Farm_Martin_Kammerer_ID3251-.jpg",
+        "author": "Martin Kammerer",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Kujaku (nishikigoi). Photo by Martin Kammerer (own work) at Konishi Koi Farm, Nishi-ku, Hiroshima, Japan."
+      }
+    },
+    {
+      "kode": "SK-005",
+      "varietas": "Tancho",
+      "breeder": "",
+      "ukuran_cm": 30,
+      "umur": "Tosai",
+      "gender": "Belum diketahui",
+      "harga": "",
+      "status": "tersedia",
+      "label": "hot",
+      "foto": "",
+      "referensi": {
+        "variety": "Tancho",
+        "path": "assets/img/references/tancho.webp",
+        "title": "Japan-Koi.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Japan-Koi.jpg",
+        "author": "Immanuel Giel",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "description": "Tancho Kohaku."
+      }
+    },
+    {
+      "kode": "SK-006",
+      "varietas": "Ogon",
+      "breeder": "",
+      "ukuran_cm": 28,
+      "umur": "Tosai",
+      "gender": "Belum diketahui",
+      "harga": "",
+      "status": "tersedia",
+      "label": "baru",
+      "foto": "",
+      "referensi": {
+        "variety": "Ogon",
+        "path": "assets/img/references/ogon.webp",
+        "title": "Yamabuki Ogon.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Yamabuki_Ogon.JPG",
+        "author": "Benutzer:Fehlwort",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "description": "Yamabuki Ogon"
+      }
+    },
+    {
+      "kode": "SK-007",
+      "varietas": "Asagi",
+      "breeder": "",
+      "ukuran_cm": 40,
+      "umur": "3 sai",
+      "gender": "Betina",
+      "harga": "",
+      "status": "tersedia",
+      "label": "",
+      "foto": "",
+      "referensi": {
+        "variety": "Asagi",
+        "path": "assets/img/references/asagi.webp",
+        "title": "Asagi.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Asagi.JPG",
+        "author": "Maxikoi",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Asagi (Koi)"
+      }
+    },
+    {
+      "kode": "SK-008",
+      "varietas": "Shiro Utsuri",
+      "breeder": "",
+      "ukuran_cm": 33,
+      "umur": "2 sai",
+      "gender": "Belum diketahui",
+      "harga": "",
+      "status": "tersedia",
+      "label": "",
+      "foto": "",
+      "referensi": {
+        "variety": "Shiro Utsuri",
+        "path": "assets/img/references/shiro-utsuri.webp",
+        "title": "Shiro Utsuri.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Shiro_Utsuri.jpg",
+        "author": "Maxikoi at Dutch Wikipedia\nLater version(s) were uploaded by Erik Baas at nl.wikipedia.\n\n(Original text: nl:Overleg gebruiker:Maxikoi)",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "description": "Shiro Utsuri"
+      }
+    }
   ]
 }
