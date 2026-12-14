@@ -3,25 +3,25 @@
   --night-2: #0A1F33;
   --night-3: #12385A;
   --aqua: #5CE1FF;
-  --red: #FF2D46;
+  --red: #B84938;
   --red-d: #D8142C;
-  --blue: #2F6BFF;
-  --yellow: #FFC83D;
-  --lilac: #CDBDFF;
+  --blue: #326C70;
+  --yellow: #E8D5A7;
+  --lilac: #E1E8DD;
   --white: #FFFFFF;
-  --paper: #F2F4F7;
+  --paper: #F6F4EF;
   --ink: #0B0F14;
   --muted: #55606C;
 
-  --display: "Unbounded", "Arial Black", system-ui, sans-serif;
+  --display: "Plus Jakarta Sans", system-ui, sans-serif;
   --sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --jp: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
 
   --wrap: 1240px;
   --gap: clamp(1.1rem, 3vw, 2rem);
   --r: 18px;
-  --border: 2.5px solid var(--ink);
-  --pop: 6px 6px 0 var(--ink);
+  --border: 1px solid rgba(32, 55, 50, .16);
+  --pop: 0 12px 36px rgba(16, 40, 34, .06);
 }
 
 *,
@@ -375,4 +375,64 @@ h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -.01em; }
 @media (max-width: 600px) {
   .steps { grid-template-columns: 1fr; }
   .hero--page { min-height: 0; padding-top: 9rem; }
+}
+
+/* Calm pond layout: generous type spacing and a dedicated area for the koi. */
+body { overflow-x: clip; }
+h2 { font-size: clamp(2rem, 4.2vw, 3.6rem); line-height: 1.12; font-weight: 600; }
+.btn, .btn--sm { box-shadow: none; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px #0002; }
+.hero { min-height: 780px; align-items: center; background: radial-gradient(ellipse at 80% 35%, #285955, #102e30 55%, #0a2023); }
+.hero__content { pointer-events: none; }
+.hero h1 { max-width: 11ch; font-size: clamp(3rem, 5.8vw, 5.5rem); font-weight: 500; line-height: 1.08; letter-spacing: -.055em; text-shadow: none; }
+.hero__lead { max-width: 37ch; color: #d1dfd9; text-shadow: none; }
+.hero__water { left: 48%; overflow: hidden; }
+.hero__hint { color: #b4d2c5; }
+.tag { rotate: none; background: transparent; color: #e8d5a7; border: 0; box-shadow: none; padding: 0; font-size: .8rem; letter-spacing: .06em; flex-wrap: wrap; }
+.tag span { background: #ffffff12; color: #d1dfd9; font-weight: 400; }
+.kanji { opacity: .28; right: 3%; }
+.lily { opacity: .25; }
+.g2 { background: #84ba9a16; }
+.fish__body { filter: drop-shadow(0 16px 7px #0006); animation-duration: 2s; }
+.koinobori, .hero--page + .koinobori { margin-top: 0; }
+.koinobori__flags { display: none; }
+.marquee { rotate: none; margin-inline: 0; background: #f1eee5; color: #38534b; border: 0; }
+.marquee span { font-size: .95rem; font-weight: 500; padding: 1.2rem 0; }
+.marquee span::after { color: #b84938; }
+.koi:hover { transform: translateY(-5px); box-shadow: 0 18px 35px #10282214; }
+.koi__pic svg, .artwork__canvas svg, .tile__koi { filter: drop-shadow(0 14px 9px #0005); }
+.koi__pic { background: radial-gradient(ellipse at 50% 30%, #32615e, #123739); }
+.koi__size { rotate: none; border: 0; background: #ffffffde; font-weight: 600; }
+.badge { border: 0; }
+.countdown-card { box-shadow: none; }
+.contact { rotate: none; }
+.visit, .cta { background: #28534c; }
+.catalog { grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); }
+.hero--page { min-height: 560px; }
+.hero--page h1 { font-size: clamp(2.6rem, 5vw, 4.5rem); }
+@media (max-width: 700px) {
+  .hero, .hero--page { min-height: 0; padding: 8rem 0 20rem; }
+  .hero h1 { font-size: clamp(2.7rem, 10vw, 4rem); max-width: 14ch; }
+  .hero__water { left: 0; top: auto; height: 300px; }
+  .hero__lead { max-width: 40ch; }
+  .hero__hint { display: none; }
+  .kanji { top: auto; bottom: 3rem; font-size: 7rem; }
+  .hero__actions { gap: .65rem; }
+  .hero__actions .btn { padding-inline: 1.15rem; font-size: .9rem; }
+}
+
+/* Real pond photography; product photos are never replaced with stock imagery. */
+.hero__water { left: 49%; inset-block: 110px 55px; border-radius: 45% 45% 14px 14px; margin-right: 3%; z-index: 0; }
+.pond-photo { width: 100%; height: 100%; object-fit: cover; object-position: 57% center; }
+.hero__content { z-index: 1; }
+.hero__water::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 70px #102e3026; pointer-events: none; }
+.hero--page .hero__water { inset-block: 100px 35px; }
+.tile__photo { width: 100%; height: 220px; object-fit: cover; border-radius: 12px; margin-top: 1.5rem; }
+.photo-pending { text-align: center; color: #d2dfd9; padding: 2rem 1rem; }
+.photo-pending span { display: block; font-size: 1.2rem; font-weight: 600; }
+.photo-pending small { display: block; max-width: 24ch; margin: .7rem auto 0; opacity: .8; }
+.photo-credit { padding-block: 1.4rem; font-size: .75rem; line-height: 1.8; }
+@media (max-width: 700px) {
+ .hero, .hero--page { padding-bottom: 23rem; }
+ .hero__water, .hero--page .hero__water { left: 1.1rem; right: 1.1rem; top: auto; bottom: 1.6rem; height: 300px; margin: 0; border-radius: 100px 100px 16px 16px; }
 }

@@ -22,7 +22,6 @@
   var alamat = document.getElementById("alamat");
   if (alamat) alamat.textContent = S.alamat;
   document.getElementById("tahun").textContent = new Date().getFullYear();
-  document.querySelectorAll("[data-koi]").forEach(function (el) { el.innerHTML = koiSVG(el.getAttribute("data-koi"), ""); });
 
   // ---------- Menu di layar kecil ----------
   var toggle = document.querySelector(".nav__toggle");
@@ -42,100 +41,6 @@
   function navState() { nav.classList.toggle("is-light", !hero || hero.getBoundingClientRect().bottom < 80); }
   window.addEventListener("scroll", navState, { passive: true });
   navState();
-
-  // ---------- Kolam malam: koi mengikuti kursor/sentuhan ----------
-  (function pond() {
-    var school = document.getElementById("school");
-    var ripples = document.getElementById("ripples");
-    if (!hero || !school) return;
-    var small = window.innerWidth < 700;
-    var kinds = small ? ["kohaku", "showa", "ogon"] : ["kohaku", "showa", "ogon", "sanke", "tancho", "kohaku"];
-    var max = parseInt(school.getAttribute("data-count"), 10);
-    if (max) kinds = kinds.slice(0, Math.min(max, kinds.length));
-    var W = 0, H = 0;
-    var pointer = { x: 0, y: 0, t: -1e9 };
-    var fish = [];
-
-    function size() { var r = hero.getBoundingClientRect(); W = r.width; H = r.height; }
-    size();
-    window.addEventListener("resize", size);
-    function rand(a, b) { return a + Math.random() * (b - a); }
-
-    kinds.forEach(function (kind, i) {
-      var el = document.createElement("div");
-      el.className = "fish";
-      var w = small ? rand(130, 170) : rand(170, 250);
-      el.style.width = w + "px";
-      el.innerHTML = '<div class="fish__body" style="animation-delay:' + (-i * 0.37) + 's">' + koiSVG(kind, "") + "</div>";
-      school.appendChild(el);
-      fish.push({ el: el, w: w, h: w * 0.4, x: rand(0.3, 0.95) * W, y: rand(0.15, 0.85) * H,
-        a: rand(0, Math.PI * 2), v: rand(0.9, 1.4), tx: rand(0, W), ty: rand(0, H), lag: rand(0.75, 1.25) });
-    });
-
-    function place(f) {
-      f.el.style.transform = "translate(" + (f.x - f.w / 2) + "px," + (f.y - f.h / 2) + "px) rotate(" + f.a + "rad)";
-    }
-    if (reduceMotion) { fish.forEach(place); return; }
-
-    function local(e) { var r = hero.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
-    function setPointer(e) { var p = local(e); pointer.x = p.x; pointer.y = p.y; pointer.t = performance.now(); }
-    var lastRipple = 0;
-    function ripple(p, big) {
-      var now = performance.now();
-      if (!big && now - lastRipple < 220) return;
-      lastRipple = now;
-      var r = document.createElement("span");
-      r.className = "ripple" + (big ? " ripple--big" : "");
-      r.style.left = p.x + "px";
-      r.style.top = p.y + "px";
-      ripples.appendChild(r);
-      setTimeout(function () { r.remove(); }, 1600);
-    }
-    hero.addEventListener("pointermove", function (e) { setPointer(e); ripple(local(e), false); });
-    hero.addEventListener("pointerdown", function (e) { setPointer(e); ripple(local(e), true); });
-
-    var running = true;
-    if ("IntersectionObserver" in window) {
-      new IntersectionObserver(function (entries) {
-        var was = running;
-        running = entries[0].isIntersecting;
-        if (running && !was) { last = performance.now(); requestAnimationFrame(tick); }
-      }).observe(hero);
-    }
-
-    var last = performance.now();
-    function tick(now) {
-      if (!running) return;
-      var dt = Math.min(48, now - last) / 16.67;
-      last = now;
-      var chasing = now - pointer.t < 2500;
-      fish.forEach(function (f, i) {
-        var tx, ty;
-        if (chasing) {
-          var ang = now / 900 * f.lag + i * 1.3;
-          var rad = 40 + i * 18;
-          tx = pointer.x + Math.cos(ang) * rad;
-          ty = pointer.y + Math.sin(ang) * rad;
-        } else {
-          if (Math.hypot(f.tx - f.x, f.ty - f.y) < 60) { f.tx = rand(0.05, 0.95) * W; f.ty = rand(0.1, 0.9) * H; }
-          tx = f.tx; ty = f.ty;
-        }
-        var want = Math.atan2(ty - f.y, tx - f.x);
-        var diff = Math.atan2(Math.sin(want - f.a), Math.cos(want - f.a));
-        var turn = (chasing ? 0.06 : 0.025) * f.lag;
-        f.a += Math.max(-turn, Math.min(turn, diff)) * dt;
-        var speed = (chasing ? 2.6 : 1) * f.v;
-        f.x += Math.cos(f.a) * speed * dt;
-        f.y += Math.sin(f.a) * speed * dt;
-        var m = f.w * 0.3;
-        f.x = Math.max(-m, Math.min(W + m, f.x));
-        f.y = Math.max(-m, Math.min(H + m, f.y));
-        place(f);
-      });
-      requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-  })();
 
   // ---------- Lelang: hitung mundur ----------
   (function auction() {
@@ -191,7 +96,7 @@
   function picture(k, cls) {
     return k.foto
       ? '<img src="' + esc(k.foto) + '" alt="' + esc(k.varietas + " " + k.ukuran_cm + " cm") + '" loading="lazy">'
-      : koiSVG(k.varietas, "Ilustrasi " + esc(k.varietas));
+      : '<div class="photo-pending"><span>Foto segera hadir</span><small>Minta foto &amp; video ikan ini via WhatsApp</small></div>';
   }
   function metaRows(k) {
     return [["Breeder", k.breeder], ["Umur", k.umur], ["Gender", k.gender], ["Harga", k.harga || "Tanya via WA"]]

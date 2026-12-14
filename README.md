@@ -27,8 +27,7 @@ Tambahkan satu baris di `data/koi.json`, misalnya:
 - `label`: `hot`, `baru` atau kosong.
 - `unggulan`: `true` untuk satu ikan yang tampil besar di bagian "Pilihan minggu ini".
 - `harga`: kosongkan untuk menampilkan "Tanyakan via WhatsApp".
-- `foto`: simpan foto di `assets/img/koi/`. Bila kosong, website menampilkan ilustrasi koi sesuai varietas
-  (Kohaku, Showa, Sanke, Tancho, Ogon, Asagi, Shiro Utsuri, Kujaku).
+- `foto`: simpan foto di `assets/img/koi/`. Bila kosong, website menampilkan “Foto segera hadir” agar foto umum tidak disalahartikan sebagai stok asli.
 - Setelah data asli terisi, ubah `"contoh": true` menjadi `"contoh": false` supaya pemberitahuan "katalog contoh" hilang.
 
 ### Jadwal lelang
@@ -65,3 +64,7 @@ Setelah perubahan di-push ke GitHub, jalankan di VPS:
 ```bash
 sudo suterakoi-update
 ```
+
+## Foto suasana
+
+`assets/img/koi-pond.webp`: “Ojiya Nishikigoi no Sato ac (3)” oleh Asturio Cantabrio, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ojiya_Nishikigoi_no_Sato_ac_(3).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Versi WebP diperkecil/dikompresi; foto turunannya tetap CC BY-SA 4.0. Kredit juga ditampilkan di footer. Foto ini untuk suasana, bukan stok Sutera Koi.
